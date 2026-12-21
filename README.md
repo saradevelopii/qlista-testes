@@ -34,9 +34,11 @@ regressao-diferencial/   roteiro que roda na versão anterior e na nova e compar
 
 ## Status
 
-A suíte cobre a interface da versão 1.7.0: abas de listas e pastas, "não encontrado", concluídos por dia e listas de tarefas. Os locators da navegação antiga ("Minhas Listas") foram trocados pelos das abas e pastas.
+Suíte alinhada à versão 1.7.0 do Qlista (abas de listas e pastas, "não encontrado", concluídos por dia e listas de tarefas). O histórico de ajustes está no [CHANGELOG.md](CHANGELOG.md).
 
-Os cenários de edição passaram a achar a linha pelo formulário aberto (`li.item--edicao`), porque com o formulário aberto o nome do item deixa de existir como texto e o locator por nome não encontra mais a linha.
+## Sobre o app testado
+
+O código do Qlista é privado. Os testes de interface rodam contra qualquer endereço onde o app esteja servido (`BASE_URL`); para ver o app funcionando, use a [demonstração pública](https://qlista-demo.pages.dev/). Os cenários foram escritos para a versão completa do app, e a demonstração pode ter diferenças (por exemplo, a faixa "Demo").
 
 ## Instalação
 
@@ -65,6 +67,12 @@ Testes unitários (Node 18 ou mais novo, sem dependências):
 
 ```bash
 APP_DIR=../lista-de-compras node --test unit/*.test.mjs
+```
+
+Dois testes comparam a versão nova com a anterior e só rodam se `APP_ANTIGO` apontar para uma cópia da 1.6.1; sem ela, ficam como pulados:
+
+```bash
+APP_DIR=../lista-de-compras APP_ANTIGO=../qlista-1.6.1 node --test unit/*.test.mjs
 ```
 
 ## Regressão diferencial

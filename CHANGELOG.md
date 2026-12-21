@@ -1,0 +1,9 @@
+# Histórico de ajustes da suíte
+
+## Alinhamento com a 1.7.0
+
+- Locators da navegação antiga ("Minhas Listas") trocados pelos das abas de listas e pastas.
+- Novos cenários: tipo de lista (compras ou tarefas), tarefas com prazo, "não encontrado" e concluídos por dia.
+- Cenários de edição passaram a achar a linha pelo formulário aberto (`li.item--edicao`): com o formulário aberto, o nome do item deixa de existir como texto e o locator por nome não encontra a linha.
+- Teste unitário passou a ler a pasta da versão anterior de `APP_ANTIGO`, sem caminho fixo.
+- Adicionados os testes unitários de tarefas e a regressão diferencial entre a 1.6.1 e a 1.7.0.
