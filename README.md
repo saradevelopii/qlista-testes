@@ -1,8 +1,20 @@
 # Qlista: testes automatizados
 
+[![Validação da suíte](https://github.com/saradevelopii/qlista-testes/actions/workflows/validacao.yml/badge.svg)](https://github.com/saradevelopii/qlista-testes/actions/workflows/validacao.yml)
+
 Testes de regressão do Qlista em Robot Framework com Browser Library (Playwright), cenários em Gherkin (português) e Page Object. Mais testes unitários em Node (cálculo, dados, tarefas) e uma regressão diferencial que compara a versão nova com a anterior.
 
 > Projeto autoral. Todos os direitos reservados, veja [LICENSE](LICENSE).
+
+## Resultado da última execução
+
+Suíte de interface em Robot Framework:
+
+![80 testes, 80 passaram](docs/resultado-robot.png)
+
+Testes unitários em Node (os 2 pulados são os comparativos com a versão anterior, que dependem de `APP_ANTIGO`):
+
+![41 passaram, 2 pulados, 0 falhas](docs/resultado-unitarios.png)
 
 ## Estrutura
 
