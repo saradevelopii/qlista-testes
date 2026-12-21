@@ -20,7 +20,8 @@ globalThis.localStorage = {
 };
 
 var APP_DIR = process.env.APP_DIR || join(process.cwd(), '..', 'lista-de-compras');
-var APP_ANTIGO = process.env.APP_ANTIGO || '/home/claude/backup-1.6.1';
+// pasta de uma cópia da versão anterior (1.6.1); sem ela, só os testes comparativos são pulados
+var APP_ANTIGO = process.env.APP_ANTIGO || '';
 var carregar = function (dir, arquivo) { return import(pathToFileURL(join(dir, arquivo)).href); };
 var nova = {
   modelos: await carregar(APP_DIR, 'js/modelos.js'),
@@ -32,9 +33,10 @@ var nova = {
 var tarefas = await carregar(APP_DIR, 'js/tarefas.js');
 var lojaMod = await carregar(APP_DIR, 'js/loja.js');
 var loja = lojaMod.loja;
-var temAntigo = true;
+var temAntigo = Boolean(APP_ANTIGO);
 var antiga = {};
 try {
+  if (!APP_ANTIGO) throw new Error('sem versão anterior');
   antiga = {
     modelos: await carregar(APP_ANTIGO, 'js/modelos.js'),
     calculo: await carregar(APP_ANTIGO, 'js/calculo.js'),
