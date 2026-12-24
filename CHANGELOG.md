@@ -1,5 +1,10 @@
 # Histórico de ajustes da suíte
 
+## Unidades cm e m (1.7.2)
+
+- Testes unitários do preço por metro, dos nomes por extenso e da regressão das unidades antigas em `unit/comprimento.test.mjs`.
+- A regressão diferencial contra a 1.7.1 mostrou só as diferenças esperadas: as duas opções novas no seletor e o número da versão.
+
 ## Enfeite de fim de ano (1.7.1)
 
 - Testes unitários do período do enfeite (24 a 31 de dezembro) em `unit/natal.test.mjs`.
