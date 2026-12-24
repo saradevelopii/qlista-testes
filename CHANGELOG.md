@@ -1,5 +1,10 @@
 # Histórico de ajustes da suíte
 
+## Enfeite de fim de ano (1.7.1)
+
+- Testes unitários do período do enfeite (24 a 31 de dezembro) em `unit/natal.test.mjs`.
+- A regressão diferencial foi rodada com o relógio fixo dentro e fora do período, para provar que o enfeite só muda a aparência. `regressao.py` aceita a variável `RELOGIO_FIXO`.
+
 ## Alinhamento com a 1.7.0
 
 - Locators da navegação antiga ("Minhas Listas") trocados pelos das abas de listas e pastas.
